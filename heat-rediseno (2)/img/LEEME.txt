@@ -1,0 +1,13 @@
+IMÁGENES DE PRODUCTO HEAT
+
+Los archivos de esta carpeta son los que muestra el sitio:
+
+  termo.jpg        -> Termo inteligente
+  ventilador.jpg   -> Ventilador portátil
+  bloqueador.jpg   -> Bloqueador solar
+
+Son renders ilustrados con el logo de HEAT estampado en cada producto (1280 x 920 px).
+Para cambiarlos por fotos reales o generadas con otra herramienta, reemplaza el archivo
+conservando el nombre y el formato JPG; no hace falta tocar el código.
+
+logo-heat.svg es el logo oficial de la marca.

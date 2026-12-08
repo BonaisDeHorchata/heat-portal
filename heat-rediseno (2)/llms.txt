@@ -1,0 +1,26 @@
+# HEAT
+> Tienda en línea (prototipo académico, ITH Equipo 5) de productos para el calor extremo en Hermosillo y Sonora. Precios en MXN; no se procesan pagos reales.
+
+## Catálogo
+- Termo inteligente ($699 MXN): Mantén tu agua fría por más tiempo durante la jornada.
+- Ventilador portátil ($499 MXN): Corriente de aire personal para traslados, filas y espacios sin clima.
+- Bloqueador Solar ($200 MXN): Protección para la piel expuesta al sol durante el día.
+- Kit Frescura HEAT ($1190 MXN): Termo inteligente + ventilador portátil + bloqueador solar.
+- Kit Sol y Agua ($809 MXN): Termo inteligente + bloqueador solar.
+
+Datos estructurados: productos.json y JSON-LD en index.html.
+
+## Cómo hacer un pedido de prueba (sin pagos reales)
+Datos de prueba: Cliente de Prueba · prueba@ejemplo.com · 6620000000 · Calle de Prueba 123, Colonia Centro, Hermosillo, Sonora · tarjeta 4242 4242 4242 4242, vence 12/30, CVV 123.
+1. En index.html, abre un producto y pulsa "Agregar +". No hace falta iniciar sesión.
+2. Abre "Mi pedido" y pulsa "Continuar".
+3. Llena entrega y pago con los datos de prueba (el botón "Usar tarjeta de prueba" llena la tarjeta) y acepta el aviso de privacidad.
+4. Pulsa "Confirmar pedido". Aparece "¡Pedido recibido!" con un folio HEAT-XXXXXXXX, solo después de guardar el pedido.
+
+## Cómo verificar el pedido
+- Cliente: sección "Seguimiento" de index.html, con el folio y el correo.
+- Empresa: sección "Registro de pedidos" de zona-docente.html (mismo navegador); ahí se puede avanzar el estado.
+- En el sitio publicado en Netlify también llega al formulario "pedido-heat".
+
+## Políticas
+politicas.html (privacidad, términos, entregas, devoluciones, garantías, contacto).
