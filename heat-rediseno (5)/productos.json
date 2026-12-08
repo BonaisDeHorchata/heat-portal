@@ -1,0 +1,65 @@
+{
+  "tienda": "HEAT",
+  "moneda": "MXN",
+  "nota": "Prototipo académico (ITH, Equipo 5). Precios propuestos; no se procesan pagos.",
+  "productos": [
+    {
+      "id": "termo",
+      "nombre": "Termo inteligente",
+      "categoria": "Hidratación",
+      "precio_mxn": 699,
+      "resumen": "Mantén tu agua fría por más tiempo durante la jornada."
+    },
+    {
+      "id": "ventilador",
+      "nombre": "Ventilador portátil",
+      "categoria": "Enfriamiento personal",
+      "precio_mxn": 499,
+      "resumen": "Corriente de aire personal para traslados, filas y espacios sin clima."
+    },
+    {
+      "id": "bloqueador",
+      "nombre": "Bloqueador Solar",
+      "categoria": "Protección solar",
+      "precio_mxn": 200,
+      "resumen": "Protección para la piel expuesta al sol durante el día."
+    },
+    {
+      "id": "kit-frescura",
+      "nombre": "Kit Frescura HEAT",
+      "categoria": "Paquete",
+      "precio_mxn": 1190,
+      "resumen": "Termo inteligente + ventilador portátil + bloqueador solar."
+    },
+    {
+      "id": "kit-sol",
+      "nombre": "Kit Sol y Agua",
+      "categoria": "Paquete",
+      "precio_mxn": 809,
+      "resumen": "Termo inteligente + bloqueador solar."
+    }
+  ],
+  "envio": {
+    "hermosillo": {
+      "descripcion": "Entrega a domicilio en Hermosillo (24 a 72 h)",
+      "costo_mxn": 60,
+      "gratis_desde_mxn": 1000
+    },
+    "punto": {
+      "descripcion": "Recoger en punto de entrega acordado en Hermosillo",
+      "costo_mxn": 0
+    },
+    "nacional": {
+      "descripcion": "Paquetería al resto de México (3 a 7 días hábiles)",
+      "costo_mxn": 150
+    }
+  },
+  "pagos": [
+    "Tarjeta de crédito",
+    "Tarjeta de débito",
+    "Transferencia SPEI",
+    "Pago en tienda (OXXO)",
+    "Pago contra entrega (solo Hermosillo)"
+  ],
+  "politicas": "politicas.html"
+}
